@@ -72,10 +72,12 @@ python test_RealTOFDSR.py --scale 4 --model_name DuCos --isNosiy 0 --pretrain ".
 
 If our method proves to be of any assistance, please consider citing:
 ```
-@article{yan2025ducos,
-  title={DuCos: Duality Constrained Depth Super-Resolution via Foundation Model},
+@inproceedings{yan2025ducos,
+  title={Ducos: Duality constrained depth super-resolution via foundation model},
   author={Yan, Zhiqiang and Wang, Zhengxue and Dong, Haoye and Li, Jun and Yang, Jian and Lee, Gim Hee},
-  journal={arXiv preprint arXiv:2503.04171},
-  year={2025}
+  booktitle={2025 IEEE/CVF International Conference on Computer Vision (ICCV)},
+  pages={8361--8371},
+  year={2025},
+  organization={IEEE}
 }
 ```
